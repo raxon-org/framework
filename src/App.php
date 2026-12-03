@@ -125,8 +125,11 @@ class App extends Data {
         if(App::is_cli() === false){
             $domains = $object->config('server.cors.domain');
             if(!empty($domains)){
-                $object->logger($object->config('project.log.debug'))->info('enable-cors');
-                $info .= ' and enabling cors';
+                $logger = $object->config('project.log.debug');
+                if($logger){
+                    $object->logger($logger)->info('enable-cors');
+                    $info .= ' and enabling cors';
+                }
                 Server::cors($object);
             }
         }
