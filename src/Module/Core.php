@@ -349,7 +349,7 @@ class Core
         if (empty($url)) {
             throw new UrlEmptyException('url is empty...');
         }
-        Server::cors($object);
+        //Server::cors($object); //where did object go?
         header('Location: ' . $url, true, $response_code);
         exit;
     }
