@@ -868,6 +868,11 @@
           "from" : "{{config('project.dir.vendor')}}{{$this.#parentNode.#parentNode.#property}}/src/Event/",
           "to" : "{{config('project.dir.event')}}",
           "recursive": true
+        },
+        {
+          "from" : "{{config('project.dir.vendor')}}{{$this.#parentNode.#parentNode.#property}}/src/Plugin/",
+          "to" : "{{config('project.dir.plugin')}}",
+          "recursive": true
         }
       ],
       "command" : [
