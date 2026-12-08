@@ -864,7 +864,6 @@ class App extends Data {
     private static function flags_options(App $object): void
     {
         $data = $object->data(App::REQUEST)->data();
-        breakpoint($data);
         $options = (object) [];
         $flags = (object) [];
         foreach($data as $nr => $parameter){
