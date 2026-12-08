@@ -1246,6 +1246,7 @@ class App extends Data {
         if(empty($options)){
             App::flags_options($object);
             $options = $object->data(App::OPTIONS);
+            breakpoint($options);
         }
         switch($type) {         
             case '#command':
